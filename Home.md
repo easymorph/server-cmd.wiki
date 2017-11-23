@@ -1,1 +1,1 @@
-**Welcome **to the server-cmd wiki!
+**Welcome** to the server-cmd wiki!
